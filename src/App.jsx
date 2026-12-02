@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, AlertCircle, ArrowRight, ArrowUpRight, Bell, BriefcaseBusiness, CalendarDays,
   Check, CheckCircle2, ChevronDown, ChevronRight, CircleHelp, Clock3, Download, FileSearch,
-  FileText, Filter, Github, GraduationCap, LayoutDashboard, Linkedin, MapPin, Menu,
+  FileText, Filter, GraduationCap, LayoutDashboard, MapPin, Menu,
   MoreHorizontal, Plus, Search, Settings2, ShieldCheck, SlidersHorizontal, Sparkles, Trash2,
   Upload, Users, Workflow, X, Zap
 } from "lucide-react";
